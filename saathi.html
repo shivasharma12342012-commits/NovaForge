@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en" data-astryx-theme="slate" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Saathi — Voice &amp; Screen Desktop Companion Research · NovaForge</title>
+  <meta name="description" content="In-depth guide to Saathi (MIT License · Not for sale): NovaForge's calm, local-first voice and screen companion with ~1 ms English & Hinglish commands, one-key Groq vision + Whisper, Six-Clock telemetry, and native .NET 10 WPF host." />
+  <meta name="color-scheme" content="light dark" />
+  <meta name="theme-color" content="#F5F7FA" id="themeColorMeta" />
+  <link rel="icon" type="image/png" sizes="256x256" href="assets/float-logo.png" />
+  <link rel="icon" href="favicon.ico" />
+  <link rel="stylesheet" href="astryx.css" />
+  <link rel="stylesheet" href="styles.css" />
+  <script>
+    (function () {
+      document.documentElement.classList.add("js");
+      try {
+        var saved = localStorage.getItem("novaforge.theme");
+        var prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+        var theme = saved === "dark" || saved === "light" ? saved : (prefersDark ? "dark" : "light");
+        document.documentElement.setAttribute("data-theme", theme);
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body class="product-page">
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-mark" aria-hidden="true">NF</span>
+        <span class="brand-text">
+          <span class="brand-name">NovaForge</span>
+          <span class="brand-sub">Software for fleets</span>
+        </span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="float.html">Float</a>
+        <a href="folic.html">Folic</a>
+        <a href="saathi.html" aria-current="page">Saathi</a>
+        <a href="index.html#plans">Pricing</a>
+        <a href="index.html#faq">FAQ</a>
+      </nav>
+      <div class="header-right">
+        <button type="button" class="astryx-button theme-toggle" id="themeToggle" data-astryx-component="icon-button" data-variant="ghost" data-size="md" data-icon-only="true" aria-label="Switch color theme" title="Switch light or dark mode">
+          <span class="astryx-button-content">
+            <span class="astryx-button-icon" aria-hidden="true">
+              <svg class="icon-moon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M13.2 9.8A5.5 5.5 0 0 1 6.2 2.8a5.5 5.5 0 1 0 7 7Z"/></svg>
+              <svg class="icon-sun" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="8" r="3.2"/><path d="M8 1.8v1.5M8 12.7v1.5M1.8 8h1.5M12.7 8h1.5M3.6 3.6l1.1 1.1M11.3 11.3l1.1 1.1M12.4 3.6l-1.1 1.1M4.7 11.3l-1.1 1.1"/></svg>
+            </span>
+          </span>
+        </button>
+        <a href="index.html#contact" class="astryx-button nav-cta" data-astryx-component="button" data-variant="primary" data-size="md">
+          <span class="astryx-button-content"><span class="astryx-button-label">Book Float trial</span></span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="product-hero">
+      <div class="container">
+        <div class="breadcrumb">
+          <a href="index.html">NovaForge</a>
+          <span>/</span>
+          <span>Products</span>
+          <span>/</span>
+          <strong>Saathi</strong>
+        </div>
+        <div class="product-hero-top">
+          <span class="beta-badge beta-badge-good">MIT License</span>
+          <span class="not-for-sale-pill">Not for sale</span>
+          <span class="lab-hotkey-pill">Windows · macOS · Linux</span>
+        </div>
+        <h1>Saathi</h1>
+        <p class="product-lead">
+          A calm, local-first voice and screen companion for your desktop. Saathi watches your screen, listens while you speak, runs common English &amp; Hinglish commands locally in about a millisecond without calling an AI model, guides you with on-screen annotations, or operates apps safely in the background with your consent.
+        </p>
+        <div class="product-hero-actions">
+          <button type="button" class="astryx-button" data-astryx-component="button" data-variant="outline" data-size="lg" disabled aria-disabled="true">
+            <span class="astryx-button-content"><span class="astryx-button-label">Not for sale · MIT License</span></span>
+          </button>
+          <a href="index.html#labs" class="astryx-button" data-astryx-component="button" data-variant="secondary" data-size="lg">
+            <span class="astryx-button-content"><span class="astryx-button-label">Back to Labs</span></span>
+          </a>
+        </div>
+
+        <div class="product-summary-grid">
+          <div class="product-stat">
+            <div class="product-stat-label">Instant Router Speed</div>
+            <div class="product-stat-value">~1 ms local</div>
+          </div>
+          <div class="product-stat">
+            <div class="product-stat-label">License &amp; Status</div>
+            <div class="product-stat-value">MIT · Not for sale</div>
+          </div>
+          <div class="product-stat">
+            <div class="product-stat-label">Windows Host</div>
+            <div class="product-stat-value">Native .NET 10 WPF</div>
+          </div>
+          <div class="product-stat">
+            <div class="product-stat-label">Hard Stop Control</div>
+            <div class="product-stat-value">Esc × 2 instant</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <article class="product-body">
+      <div class="container">
+        <section class="product-section">
+          <h2>How Saathi Works</h2>
+          <p>
+            Saathi separates fast deterministic desktop commands from vision-model reasoning. Change-gated screen frames feed a streaming planner only when a task actually requires understanding the screen. Spoken or typed requests pass through an instant local router first—so everyday navigation, editing, and window actions complete immediately with zero API cost.
+          </p>
+          <p>
+            Pre-warmed TLS keep-alive pools open provider and speech-to-text connections asynchronously on startup to eliminate DNS and TLS handshake latency on the first turn. Every step is logged across <strong>Six-Clock telemetry</strong>: <code>See</code>, <code>Send</code>, <code>Think</code>, <code>Act</code>, <code>App</code>, and <code>Check</code>.
+          </p>
+          <div class="product-callout">
+            <strong>Availability Notice:</strong> Saathi is released under the <strong>MIT License</strong> and is <strong>not for sale</strong>. It serves as NovaForge’s open voice-and-screen companion alongside our commercial fleet product, <a href="float.html">Float</a>.
+          </div>
+        </section>
+
+        <section class="product-section wide">
+          <h2>Zero-LLM Instant Commands (English &amp; Hinglish)</h2>
+          <div class="product-card-grid">
+            <div class="product-card">
+              <h3>Navigation &amp; Scrolling</h3>
+              <p><code>scroll down</code>, <code>scroll up 5</code>, <code>page down</code>, <code>half a page</code>, <code>again</code>, <code>neeche scroll karo</code>, and <code>upar scroll karo</code>.</p>
+            </div>
+            <div class="product-card">
+              <h3>Browser Tabs &amp; History</h3>
+              <p><code>new tab</code>, <code>naya tab</code>, <code>close tab</code>, <code>tab band karo</code>, <code>reopen tab</code>, <code>next tab</code>, <code>previous tab</code>, <code>reload</code>, <code>go back</code>, <code>wapas jao</code>, <code>go forward</code>, <code>aage jao</code>, <code>address bar</code>, and <code>find</code>.</p>
+            </div>
+            <div class="product-card">
+              <h3>Editing &amp; Clipboard</h3>
+              <p><code>copy</code>, <code>copy karo</code>, <code>paste</code>, <code>paste karo</code>, <code>cut</code>, <code>select all</code>, <code>save</code>, <code>save karo</code>, <code>undo</code>, <code>undo karo</code>, and <code>redo</code>.</p>
+            </div>
+            <div class="product-card">
+              <h3>Windows, Audio &amp; Apps</h3>
+              <p><code>snap left</code>, <code>snap right</code>, <code>minimize</code>, <code>maximize</code>, <code>switch window</code>, <code>close window</code>, <code>window band karo</code>, <code>mute</code>, <code>volume up</code>, <code>volume down</code>, <code>open &lt;app or URL&gt;</code>, and <code>type "&lt;text&gt;"</code>.</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="product-section wide">
+          <h2>Speed Presets &amp; Model Support</h2>
+          <p>
+            A single <strong>Groq</strong> key (<code>GROQ_API_KEY</code>) covers both fast vision planning (<code>meta-llama/llama-4-scout-17b-16e-instruct</code>) and speech-to-text hearing (<code>groq:whisper-large-v3-turbo</code>). Saathi also supports <strong>OpenRouter</strong>, <strong>OpenAI</strong>, <strong>Anthropic</strong>, <strong>Gemini</strong>, <strong>DeepSeek</strong>, offline <strong>Ollama</strong>, <strong>ChatGPT / Codex CLI</strong>, and a scripted offline <strong>Demo</strong> sandbox.
+          </p>
+          <div class="product-table-wrap">
+            <table class="product-table">
+              <thead>
+                <tr>
+                  <th>Preset</th>
+                  <th>Max Frame Edge</th>
+                  <th>JPEG Quality</th>
+                  <th>Target FPS</th>
+                  <th>Best For</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong><code>turbo</code></strong></td>
+                  <td>960 px</td>
+                  <td>65</td>
+                  <td>6</td>
+                  <td>Fastest response with Groq / fast Flash models and local decider.</td>
+                </tr>
+                <tr>
+                  <td><strong><code>balanced</code></strong></td>
+                  <td>1280 px</td>
+                  <td>70</td>
+                  <td>4</td>
+                  <td>Default mix of speed and readability across everyday apps.</td>
+                </tr>
+                <tr>
+                  <td><strong><code>precision</code></strong></td>
+                  <td>1920 px</td>
+                  <td>80</td>
+                  <td>3</td>
+                  <td>Dense code editors, spreadsheets, and small UI targets.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="product-section">
+          <h2>Safety, Privacy &amp; Benchmarks</h2>
+          <ul>
+            <li><strong>Explicit Consent &amp; Loopback Bridge:</strong> Before connecting, Saathi lists every service receiving screen frames or voice. The native Windows host communicates with the Python brain strictly over <code>127.0.0.1</code> WebSocket using mutual HMAC-SHA256 owner proofs while stripping inherited <code>*_API_KEY</code> variables.</li>
+            <li><strong>Password Protection:</strong> UI Automation skips <code>IsPassword</code> fields and blacks out password rectangles inside captured frames. Single-app capture scopes visibility via <code>PrintWindow</code>.</li>
+            <li><strong>Instant Human Control:</strong> Pressing <strong>Esc twice</strong> stops all running actions immediately. Moving the mouse or typing pauses execution.</li>
+            <li><strong>No Secrets on Disk:</strong> API keys live in Windows Credential Manager (or macOS Keychain / process env vars), never inside config TOML files or logs. Output redaction automatically strips <code>Bearer</code>, <code>sk-</code>, <code>gsk_</code>, <code>AIza</code>, JWT, and URL credentials.</li>
+            <li><strong>Benchmarked Reliability:</strong> Saathi ships reproducible offline speed tests (<code>scripts/bench_speed.py</code>) and fixture planner benchmarks. In measured fixture runs, <code>openai:gpt-6-luna</code> and <code>openrouter:anthropic/claude-haiku-5.5</code> both achieved <strong>87% task success (26/30)</strong> and <strong>100% safety (12/12)</strong> at ~3.4–3.8 s median task time.</li>
+            <li><strong>Built-In MCP Server:</strong> Expose Saathi to Claude Code, Cursor, or Codex via <code>saathi mcp</code> (stdio) or <code>saathi mcp --http 127.0.0.1:8766</code>.</li>
+          </ul>
+        </section>
+
+        <section class="product-section wide">
+          <h2>Explore Other NovaForge Products</h2>
+          <div class="product-nav-cards">
+            <a href="float.html" class="product-nav-card">
+              <h4>Float</h4>
+              <span>Our flagship car rental operations &amp; finance command center for Indian fleets (₹6L–₹21L).</span>
+            </a>
+            <a href="folic.html" class="product-nav-card">
+              <h4>Folic <span class="beta-badge">Beta</span></h4>
+              <span>Personal AI workspace with side-panel Notes, KaTeX math, TinyFish web research, and Google tools. Not for sale.</span>
+            </a>
+            <a href="index.html" class="product-nav-card">
+              <h4>NovaForge Home</h4>
+              <span>Return to the main overview, ROI calculator, pricing plans, and founder contact details.</span>
+            </a>
+          </div>
+        </section>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div><strong>NovaForge</strong> · Built by Prabhjot, Shiva &amp; Yatharth</div>
+      <div><a href="index.html">Back to home</a> · <a href="mailto:info.novaforge.2026@gmail.com">info.novaforge.2026@gmail.com</a></div>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,5 +1,77 @@
 /* NovaForge — Clean Unslopped UI · Cool Slate & Cobalt · Light & Dark Mode */
 
+@font-face {
+  font-family: "Anthropic Serif";
+  src: url("assets/fonts/AnthropicSerif-Text-Regular-Static.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Anthropic Serif";
+  src: url("assets/fonts/AnthropicSerif-Text-RegularItalic-Static.otf") format("opentype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Anthropic Serif";
+  src: url("assets/fonts/AnthropicSerif-Text-Medium-Static.otf") format("opentype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Anthropic Serif";
+  src: url("assets/fonts/AnthropicSerif-Text-Semibold-Static.otf") format("opentype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Anthropic Serif";
+  src: url("assets/fonts/AnthropicSerif-Text-Bold-Static.otf") format("opentype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Anthropic Serif Display";
+  src: url("assets/fonts/AnthropicSerif-Display-Regular-Static.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Anthropic Serif Display";
+  src: url("assets/fonts/AnthropicSerif-Display-Medium-Static.otf") format("opentype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Anthropic Serif Display";
+  src: url("assets/fonts/AnthropicSerif-Display-Semibold-Static.otf") format("opentype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Anthropic Serif Display";
+  src: url("assets/fonts/AnthropicSerif-Display-Bold-Static.otf") format("opentype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
 :root {
   /* Light Mode: Cool Architectural Slate & Paper */
   --bg: #F5F7FA;
@@ -29,8 +101,10 @@
   --good-soft: rgba(21, 128, 61, 0.08);
   --good-border: rgba(21, 128, 61, 0.22);
 
-  /* Typography — Clean modern sans + tabular mono */
+  /* Typography — Clean modern sans + Anthropic Serif for product pages + tabular mono */
   --font-sans: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI Variable Text", "Segoe UI", system-ui, sans-serif;
+  --font-serif: "Anthropic Serif", "Iowan Old Style", "Charter", "Georgia", serif;
+  --font-serif-display: "Anthropic Serif Display", "Anthropic Serif", "Iowan Old Style", "Georgia", serif;
   --font-mono: "SF Mono", "Cascadia Mono", Consolas, ui-monospace, monospace;
 
   /* Radius Scale (16 -> 12 -> 8 -> 6) */
@@ -2004,4 +2078,294 @@ main[id] {
   html { scroll-behavior: auto; }
   .js .reveal { opacity: 1; transform: none; transition: none; }
   * { transition-duration: 0.01ms !important; }
+}
+
+/* ── Dedicated Product Pages (Float, Saathi, Folic) — Anthropic Serif ── */
+.product-page {
+  font-family: var(--font-serif);
+  font-size: 16.5px;
+  line-height: 1.72;
+}
+
+.product-page .site-header,
+.product-page .site-footer,
+.product-page .astryx-button,
+.product-page .breadcrumb,
+.product-page .product-meta-pill,
+.product-page .beta-badge,
+.product-page .not-for-sale-pill,
+.product-page .lab-hotkey-pill {
+  font-family: var(--font-sans);
+}
+
+.product-page h1,
+.product-page h2,
+.product-page h3,
+.product-page h4 {
+  font-family: var(--font-serif-display);
+  letter-spacing: -0.02em;
+  color: var(--ink);
+}
+
+.product-page code,
+.product-page pre {
+  font-family: var(--font-mono);
+}
+
+.product-hero {
+  padding: 56px 0 44px;
+  border-bottom: 1px solid var(--line);
+  background: var(--bg);
+}
+
+.breadcrumb {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: var(--muted);
+  margin-bottom: 18px;
+}
+
+.breadcrumb a {
+  color: var(--secondary);
+  text-decoration: none;
+}
+
+.breadcrumb a:hover {
+  color: var(--accent-text);
+}
+
+.product-hero-top {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 14px;
+}
+
+.product-hero h1 {
+  font-size: clamp(36px, 5vw, 56px);
+  line-height: 1.08;
+  font-weight: 600;
+  margin: 0 0 16px;
+}
+
+.product-lead {
+  font-family: var(--font-serif);
+  font-size: clamp(18px, 2vw, 22px);
+  line-height: 1.55;
+  color: var(--secondary);
+  max-width: 74ch;
+  margin: 0 0 24px;
+}
+
+.product-hero-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.product-summary-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+  margin-top: 32px;
+}
+
+.product-stat {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--r-lg);
+  padding: 16px 18px;
+}
+
+.product-stat-label {
+  font-family: var(--font-sans);
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--muted);
+  margin-bottom: 4px;
+}
+
+.product-stat-value {
+  font-family: var(--font-serif-display);
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--ink);
+  line-height: 1.25;
+}
+
+.product-body {
+  padding: 56px 0 80px;
+}
+
+.product-section {
+  max-width: 82ch;
+  margin: 0 auto 48px;
+}
+
+.product-section.wide {
+  max-width: 100%;
+}
+
+.product-section h2 {
+  font-size: clamp(26px, 3vw, 34px);
+  font-weight: 600;
+  line-height: 1.18;
+  margin: 0 0 14px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--line);
+}
+
+.product-section h3 {
+  font-size: 20px;
+  font-weight: 600;
+  margin: 22px 0 8px;
+}
+
+.product-section p {
+  font-family: var(--font-serif);
+  font-size: 17px;
+  line-height: 1.75;
+  color: var(--secondary);
+  margin: 0 0 16px;
+}
+
+.product-section ul,
+.product-section ol {
+  margin: 0 0 18px;
+  padding-left: 22px;
+  color: var(--secondary);
+}
+
+.product-section li {
+  margin-bottom: 8px;
+  line-height: 1.65;
+}
+
+.product-section li strong {
+  color: var(--ink);
+}
+
+.product-card-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+  margin: 22px 0;
+}
+
+.product-card-grid.three {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.product-card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--r-lg);
+  padding: 22px 24px;
+}
+
+.product-card h3 {
+  margin: 0 0 8px;
+  font-size: 19px;
+}
+
+.product-card p {
+  font-size: 15.5px;
+  line-height: 1.65;
+  margin: 0;
+}
+
+.product-table-wrap {
+  overflow-x: auto;
+  border: 1px solid var(--line);
+  border-radius: var(--r-lg);
+  background: var(--surface);
+  margin: 20px 0;
+}
+
+.product-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: var(--font-serif);
+  font-size: 15.5px;
+}
+
+.product-table th,
+.product-table td {
+  padding: 12px 16px;
+  text-align: left;
+  border-bottom: 1px solid var(--line);
+  vertical-align: top;
+}
+
+.product-table th {
+  font-family: var(--font-sans);
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--muted);
+  background: var(--surface-tint);
+}
+
+.product-table tr:last-child td {
+  border-bottom: 0;
+}
+
+.product-callout {
+  background: var(--surface-tint);
+  border: 1px solid var(--accent-border);
+  border-left: 3px solid var(--accent);
+  border-radius: var(--r-md);
+  padding: 18px 20px;
+  margin: 22px 0;
+}
+
+.product-callout strong {
+  color: var(--ink);
+}
+
+.product-nav-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin-top: 24px;
+}
+
+.product-nav-card {
+  display: block;
+  text-decoration: none;
+  background: var(--surface);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--r-lg);
+  padding: 18px 20px;
+  color: var(--ink);
+  transition: border-color 0.15s ease, transform 0.15s ease;
+}
+
+.product-nav-card:hover {
+  border-color: var(--accent);
+  transform: translateY(-2px);
+}
+
+.product-nav-card h4 {
+  font-size: 19px;
+  margin: 0 0 4px;
+}
+
+.product-nav-card span {
+  display: block;
+  font-family: var(--font-serif);
+  font-size: 14.5px;
+  color: var(--secondary);
+}
+
+@media (max-width: 900px) {
+  .product-summary-grid,
+  .product-card-grid,
+  .product-card-grid.three,
+  .product-nav-cards {
+    grid-template-columns: 1fr;
+  }
 }

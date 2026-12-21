@@ -60,12 +60,12 @@
       </a>
 
       <nav class="nav-links" aria-label="Primary">
+        <a href="float.html">Float</a>
+        <a href="folic.html">Folic</a>
+        <a href="saathi.html">Saathi</a>
         <a href="#products" data-section="products">Savings</a>
-        <a href="#pilot" data-section="pilot">Free trial</a>
         <a href="#plans" data-section="plans">Pricing</a>
-        <a href="#workflow" data-section="workflow">Setup</a>
         <a href="#labs" data-section="labs">Labs</a>
-        <a href="#founders" data-section="founders">Team</a>
         <a href="#faq" data-section="faq">FAQ</a>
       </nav>
 
@@ -798,20 +798,20 @@
           <!-- Project 1: Float Personal (Beta · Not for sale) -->
           <article class="lab-card reveal">
             <div class="lab-card-top">
-              <span class="lab-kicker">Personal AI &amp; sheet app</span>
+              <span class="lab-kicker">Personal AI workspace &amp; notes</span>
               <span class="not-for-sale-pill">Not for sale</span>
             </div>
 
             <div class="lab-title-row">
-              <h3>Float Personal</h3>
+              <h3>Folic</h3>
               <span class="beta-badge">Beta</span>
             </div>
 
             <p class="lab-desc">
-              Our private personal AI helper and built-in 1,000 × 1,000 spreadsheet app for Windows and Mac. Write notes, read PDFs and Excel files, and run formulas in under half a second—kept 100% on your own PC and <strong>not for sale</strong>.
+              Our private personal AI workspace with side-panel Notes &amp; Artifacts, KaTeX math, Shiki code blocks, local file tools, Google Workspace, and TinyFish web research. Built for focused thinking—<strong>not for sale</strong>.
             </p>
 
-            <div class="lab-tabs" role="tablist" aria-label="Float Personal views">
+            <div class="lab-tabs" role="tablist" aria-label="Folic views">
               <button
                 type="button"
                 class="astryx-button astryx-toggle-button lab-tab active"
@@ -824,7 +824,7 @@
                 role="tab"
                 aria-selected="true"
               >
-                <span class="astryx-button-content"><span class="astryx-button-label">AI &amp; private files</span></span>
+                <span class="astryx-button-content"><span class="astryx-button-label">Notes &amp; research</span></span>
               </button>
               <button
                 type="button"
@@ -838,23 +838,23 @@
                 role="tab"
                 aria-selected="false"
               >
-                <span class="astryx-button-content"><span class="astryx-button-label">1,000 × 1,000 Sheets</span></span>
+                <span class="astryx-button-content"><span class="astryx-button-label">Tools &amp; voice</span></span>
               </button>
             </div>
 
             <div class="lab-panel" id="personal-workspace">
               <ul class="feature-list lab-features">
                 <li>
-                  <strong>Opens in 0.3 seconds on Windows &amp; Mac</strong>
-                  <span class="tech-spec">Needs no extra setup and saves your chats and daily backups right on your PC</span>
+                  <strong>Side-panel Notes &amp; Artifacts with version history</strong>
+                  <span class="tech-spec">Prose notes, syntax-highlighted code, and LaTeX math derivations rendered side by side</span>
                 </li>
                 <li>
-                  <strong>Use your own AI key or offline AI</strong>
-                  <span class="tech-spec">Works with OpenAI, Claude, Gemini, or free offline Ollama models with locked key storage</span>
+                  <strong>Multi-provider streaming AI</strong>
+                  <span class="tech-spec">Connect OpenAI, Anthropic, Google Gemini, or Groq—pick models sorted newest first</span>
                 </li>
                 <li>
-                  <strong>Read PDFs, Word &amp; Excel files privately</strong>
-                  <span class="tech-spec">Ask questions about your own files without uploading them to random websites</span>
+                  <strong>TinyFish web search &amp; clean Markdown fetch</strong>
+                  <span class="tech-spec">Runs TinySearch, TinyFetch, and JS-rendered web tasks with open-web fallback</span>
                 </li>
               </ul>
             </div>
@@ -862,16 +862,16 @@
             <div class="lab-panel" id="personal-sheets" hidden>
               <ul class="feature-list lab-features">
                 <li>
-                  <strong>Fast 1,000 × 1,000 spreadsheet grid</strong>
-                  <span class="tech-spec">One million smooth cells with 85+ built-in Excel-style math and lookup formulas</span>
+                  <strong>Local workspace file tools with approval gates</strong>
+                  <span class="tech-spec">List, read, and write local files safely inside your chosen folder</span>
                 </li>
                 <li>
-                  <strong>Check AI edits before saving</strong>
-                  <span class="tech-spec">See every cell change clearly before you accept it, with easy 1-click undo</span>
+                  <strong>Groq Whisper voice dictation</strong>
+                  <span class="tech-spec">Fast spoken input directly into your chat and note composer</span>
                 </li>
                 <li>
-                  <strong>Save as Excel, PDF, or CSV</strong>
-                  <span class="tech-spec">Open and save clean .xlsx sheets, PDF reports, and simple charts offline</span>
+                  <strong>Gmail, Calendar &amp; Drive integration</strong>
+                  <span class="tech-spec">Search, read, draft emails, inspect events, and find Drive docs directly</span>
                 </li>
               </ul>
             </div>
@@ -880,39 +880,37 @@
               <div class="lab-status-note">
                 <strong>Status:</strong> Beta · Not for sale
               </div>
-              <button
-                type="button"
+              <a
+                href="folic.html"
                 class="astryx-button"
                 data-astryx-component="button"
-                data-variant="outline"
+                data-variant="secondary"
                 data-size="md"
-                disabled
-                aria-disabled="true"
               >
                 <span class="astryx-button-content">
-                  <span class="astryx-button-label">Beta · Not for sale</span>
+                  <span class="astryx-button-label">Read Folic page →</span>
                 </span>
-              </button>
+              </a>
             </div>
           </article>
 
-          <!-- Project 2: Float Hear (Voice Typing + Fast & Stable AI Agent) -->
+          <!-- Project 2: Saathi (Local-first voice & screen companion) -->
           <article class="lab-card lab-card-hear reveal">
             <div class="lab-card-top">
-              <span class="lab-kicker lab-kicker-good">Voice typing &amp; talkable PC helper</span>
-              <span class="lab-hotkey-pill">Right Alt · Right Ctrl</span>
+              <span class="lab-kicker lab-kicker-good">Voice &amp; screen desktop companion</span>
+              <span class="not-for-sale-pill">Not for sale</span>
             </div>
 
             <div class="lab-title-row">
-              <h3>Float Hear</h3>
-              <span class="beta-badge beta-badge-good">Voice + Agent</span>
+              <h3>Saathi</h3>
+              <span class="beta-badge beta-badge-good">MIT · Desktop</span>
             </div>
 
             <p class="lab-desc">
-              A fast, steady voice typing and PC action helper. Hold <code>Right Alt</code> to speak and type clean English, Hindi, or Hinglish into any app in 1 second—or hold <code>Right Ctrl</code> to tell your PC what task to get done.
+              A calm, local-first voice and screen companion for Windows and macOS. Runs common English &amp; Hinglish commands in ~1 ms without a model call, guides you on screen, and protects passwords with <code>Esc × 2</code> hard stop.
             </p>
 
-            <div class="lab-tabs" role="tablist" aria-label="Float Hear capabilities">
+            <div class="lab-tabs" role="tablist" aria-label="Saathi capabilities">
               <button
                 type="button"
                 class="astryx-button astryx-toggle-button lab-tab active"
@@ -925,7 +923,7 @@
                 role="tab"
                 aria-selected="true"
               >
-                <span class="astryx-button-content"><span class="astryx-button-label">Hear &amp; type anywhere</span></span>
+                <span class="astryx-button-content"><span class="astryx-button-label">Voice &amp; instant router</span></span>
               </button>
               <button
                 type="button"
@@ -939,23 +937,23 @@
                 role="tab"
                 aria-selected="false"
               >
-                <span class="astryx-button-content"><span class="astryx-button-label">Fast &amp; steady tasks</span></span>
+                <span class="astryx-button-content"><span class="astryx-button-label">Safety &amp; architecture</span></span>
               </button>
             </div>
 
             <div class="lab-panel" id="hear-dictation">
               <ul class="feature-list lab-features">
                 <li>
-                  <strong>Types what you say in ~1 second</strong>
-                  <span class="tech-spec">Removes "um", "uh", and spoken mistakes ("5 pm, wait make it 6 pm" becomes "6 pm")</span>
+                  <strong>Zero-LLM instant commands (English &amp; Hinglish)</strong>
+                  <span class="tech-spec">Scroll, switch tabs, copy/paste/save, snap windows, mute/volume in ~1 ms locally</span>
                 </li>
                 <li>
-                  <strong>Understands English, Hindi &amp; Hinglish</strong>
-                  <span class="tech-spec">Knows if you are inside code, email, WhatsApp, or notes so formatting stays natural</span>
+                  <strong>One-key Groq vision + Whisper hearing</strong>
+                  <span class="tech-spec">Works with one Groq key, or OpenRouter, OpenAI, Anthropic, Gemini, DeepSeek, or offline Ollama</span>
                 </li>
                 <li>
-                  <strong>Never steals your cursor or messes up copy-paste</strong>
-                  <span class="tech-spec">Tiny floating voice bar types right where you are working and keeps your clipboard clean</span>
+                  <strong>Six-Clock latency telemetry &amp; speed presets</strong>
+                  <span class="tech-spec">Tracks See, Send, Think, Act, App, and Check clocks with turbo, balanced &amp; precision modes</span>
                 </li>
               </ul>
             </div>
@@ -963,33 +961,33 @@
             <div class="lab-panel" id="hear-agent" hidden>
               <ul class="feature-list lab-features">
                 <li>
-                  <strong>Instant voice shortcuts &amp; multi-app routines</strong>
-                  <span class="tech-spec">Open apps, switch or snap windows, change brightness/volume, and set timers in a blink</span>
+                  <strong>Native .NET 10 WPF host + Astryx Control Center</strong>
+                  <span class="tech-spec">Loopback WebSocket bridge with mutual HMAC-SHA256 proofs and Credential Manager keys</span>
                 </li>
                 <li>
-                  <strong>Reads your screen, fixes text &amp; opens PDFs</strong>
-                  <span class="tech-spec">Ask about an error on your screen, rewrite selected text in place, or read Desktop PDFs</span>
+                  <strong>Password-field blackout &amp; Esc × 2 hard stop</strong>
+                  <span class="tech-spec">Skips IsPassword UIA fields, redacts API keys automatically, and pauses when you move the mouse</span>
                 </li>
                 <li>
-                  <strong>Double-checks its work &amp; speaks back</strong>
-                  <span class="tech-spec">Confirms every action actually ran, remembers your preferences, and shows a clean summary card</span>
+                  <strong>Built-in MCP server for coding agents</strong>
+                  <span class="tech-spec">Expose Saathi over stdio or loopback HTTP to Claude Code, Cursor, or Codex</span>
                 </li>
               </ul>
             </div>
 
             <div class="lab-footer">
               <div class="lab-status-note">
-                <strong>Speed:</strong> ~1s voice typing · steady PC actions
+                <strong>Status:</strong> Not for sale · MIT License
               </div>
               <a
-                href="#contact"
+                href="saathi.html"
                 class="astryx-button"
                 data-astryx-component="button"
                 data-variant="secondary"
                 data-size="md"
               >
                 <span class="astryx-button-content">
-                  <span class="astryx-button-label">Ask the founders</span>
+                  <span class="astryx-button-label">Read Saathi page →</span>
                 </span>
               </a>
             </div>

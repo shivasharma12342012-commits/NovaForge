@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en" data-astryx-theme="slate" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Folic (Beta) — Personal AI Workspace Research · NovaForge</title>
+  <meta name="description" content="In-depth guide to Folic (Beta · Not for sale): NovaForge's personal AI workspace featuring side-panel Notes & Artifacts, KaTeX math, Shiki code blocks, TinyFish web research, Google Workspace, and Groq Whisper dictation." />
+  <meta name="color-scheme" content="light dark" />
+  <meta name="theme-color" content="#F5F7FA" id="themeColorMeta" />
+  <link rel="icon" type="image/png" sizes="256x256" href="assets/float-logo.png" />
+  <link rel="icon" href="favicon.ico" />
+  <link rel="stylesheet" href="astryx.css" />
+  <link rel="stylesheet" href="styles.css" />
+  <script>
+    (function () {
+      document.documentElement.classList.add("js");
+      try {
+        var saved = localStorage.getItem("novaforge.theme");
+        var prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+        var theme = saved === "dark" || saved === "light" ? saved : (prefersDark ? "dark" : "light");
+        document.documentElement.setAttribute("data-theme", theme);
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body class="product-page">
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-mark" aria-hidden="true">NF</span>
+        <span class="brand-text">
+          <span class="brand-name">NovaForge</span>
+          <span class="brand-sub">Software for fleets</span>
+        </span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="float.html">Float</a>
+        <a href="folic.html" aria-current="page">Folic</a>
+        <a href="saathi.html">Saathi</a>
+        <a href="index.html#plans">Pricing</a>
+        <a href="index.html#faq">FAQ</a>
+      </nav>
+      <div class="header-right">
+        <button type="button" class="astryx-button theme-toggle" id="themeToggle" data-astryx-component="icon-button" data-variant="ghost" data-size="md" data-icon-only="true" aria-label="Switch color theme" title="Switch light or dark mode">
+          <span class="astryx-button-content">
+            <span class="astryx-button-icon" aria-hidden="true">
+              <svg class="icon-moon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M13.2 9.8A5.5 5.5 0 0 1 6.2 2.8a5.5 5.5 0 1 0 7 7Z"/></svg>
+              <svg class="icon-sun" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="8" r="3.2"/><path d="M8 1.8v1.5M8 12.7v1.5M1.8 8h1.5M12.7 8h1.5M3.6 3.6l1.1 1.1M11.3 11.3l1.1 1.1M12.4 3.6l-1.1 1.1M4.7 11.3l-1.1 1.1"/></svg>
+            </span>
+          </span>
+        </button>
+        <a href="index.html#contact" class="astryx-button nav-cta" data-astryx-component="button" data-variant="primary" data-size="md">
+          <span class="astryx-button-content"><span class="astryx-button-label">Book Float trial</span></span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="product-hero">
+      <div class="container">
+        <div class="breadcrumb">
+          <a href="index.html">NovaForge</a>
+          <span>/</span>
+          <span>Products</span>
+          <span>/</span>
+          <strong>Folic</strong>
+        </div>
+        <div class="product-hero-top">
+          <span class="beta-badge">Beta</span>
+          <span class="not-for-sale-pill">Not for sale</span>
+          <span class="lab-hotkey-pill">React 19 · Express 5 · Astryx</span>
+        </div>
+        <h1>Folic</h1>
+        <p class="product-lead">
+          NovaForge’s calm, private personal AI workspace for deep thinking, structured notes, mathematics, code, and live web research—combining side-panel versioned Notes &amp; Artifacts, multi-provider streaming models, Groq Whisper voice dictation, and local file tools in one focused desktop window.
+        </p>
+        <div class="product-hero-actions">
+          <button type="button" class="astryx-button" data-astryx-component="button" data-variant="outline" data-size="lg" disabled aria-disabled="true">
+            <span class="astryx-button-content"><span class="astryx-button-label">Beta · Not for sale</span></span>
+          </button>
+          <a href="index.html#labs" class="astryx-button" data-astryx-component="button" data-variant="secondary" data-size="lg">
+            <span class="astryx-button-content"><span class="astryx-button-label">Back to Labs</span></span>
+          </a>
+        </div>
+
+        <div class="product-summary-grid">
+          <div class="product-stat">
+            <div class="product-stat-label">Release Status</div>
+            <div class="product-stat-value">Beta · Not for sale</div>
+          </div>
+          <div class="product-stat">
+            <div class="product-stat-label">Interface Stack</div>
+            <div class="product-stat-value">React 19 + Astryx</div>
+          </div>
+          <div class="product-stat">
+            <div class="product-stat-label">Rendering Engine</div>
+            <div class="product-stat-value">KaTeX + Shiki + Marked</div>
+          </div>
+          <div class="product-stat">
+            <div class="product-stat-label">Voice Input</div>
+            <div class="product-stat-value">Groq Whisper</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <article class="product-body">
+      <div class="container">
+        <section class="product-section">
+          <h2>What Folic Is</h2>
+          <p>
+            Folic is an internal NovaForge research project built to feel like a quiet editorial notebook paired with a capable local AI agent. Unlike cluttered browser tabs, Folic runs as a dedicated standalone window backed by a fast local Node.js / Express 5 server (<code>dist-server/index.mjs</code>) that keeps your chats, notes, and API keys stored locally inside <code>data/</code>.
+          </p>
+          <div class="product-callout">
+            <strong>Availability Notice:</strong> Folic is currently in <strong>Beta</strong> and is <strong>not for sale</strong>. It is developed and used internally by the NovaForge founders alongside our commercial flagship product, <a href="float.html">Float</a>.
+          </div>
+        </section>
+
+        <section class="product-section wide">
+          <h2>Core Capabilities</h2>
+          <div class="product-card-grid">
+            <div class="product-card">
+              <h3>Side-Panel Notes &amp; Artifacts</h3>
+              <p>When you ask Folic to draft a document, study guide, code artifact, or math derivation, it invokes <code>create_note</code> or <code>update_note</code> so the output opens beside your conversation in a dedicated Notes panel with full version history (<code>v1</code>, <code>v2</code>, <code>v3</code>…).</p>
+            </div>
+            <div class="product-card">
+              <h3>Rich Typography, Math &amp; Code</h3>
+              <p>Long-form prose is rendered with editorial serif typography alongside <strong>KaTeX</strong> inline and display LaTeX mathematics (<code>$...$</code> and <code>$$...$$</code>), <strong>Shiki</strong> syntax-highlighted code blocks, and clean Markdown tables powered by <code>marked</code>.</p>
+            </div>
+            <div class="product-card">
+              <h3>Multi-Provider Streaming Models</h3>
+              <p>Connect your own API keys across OpenAI, Anthropic, Google Gemini, and Groq. Folic automatically queries available models, ranks newer generations first, highlights free-tier Gemini and Groq models, and streams both final answers and thinking blocks in real time via SSE.</p>
+            </div>
+            <div class="product-card">
+              <h3>Groq Whisper Voice Dictation</h3>
+              <p>The built-in <code>useGroqDictation</code> hook streams spoken audio directly through the local backend’s transcription route (<code>server/transcribe.ts</code>) so you can dictate prompts and long notes quickly without leaving your keyboard.</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="product-section">
+          <h2>Built-In Tooling &amp; Integrations</h2>
+          <p>
+            Folic pairs conversational streaming with structured tool execution (`server/tools.ts`) designed with clear approval boundaries:
+          </p>
+          <ul>
+            <li><strong>Local Workspace File Tools:</strong> <code>list_workspace_files</code>, <code>read_workspace_file</code>, and <code>write_workspace_file</code> operate strictly inside your configured local workspace directory.</li>
+            <li><strong>TinyFish Web Research Toolkit:</strong> Combines <strong>TinySearch</strong> for web search with automatic top-result reading, <strong>TinyFetch</strong> to extract up to 10 webpages as clean Markdown, and <strong>TinyAgent</strong> (<code>run_web_automation</code>, <code>get_web_run</code>, <code>list_web_runs</code>) for interactive multi-step web tasks—plus an open-web fallback when no TinyFish key is present.</li>
+            <li><strong>Google Workspace Integration:</strong> Optional OAuth connection (`server/integrations/google.ts`) enables <strong>Gmail</strong> (search, read, create drafts, send), <strong>Google Calendar</strong> (list and create events), and <strong>Google Drive</strong> (search files).</li>
+            <li><strong>Human-in-the-Loop Tool Approvals:</strong> Sensitive tool actions pause in <code>pendingApprovals</code> until you explicitly approve or reject them from the chat interface.</li>
+          </ul>
+        </section>
+
+        <section class="product-section wide">
+          <h2>Technical Architecture</h2>
+          <div class="product-table-wrap">
+            <table class="product-table">
+              <thead>
+                <tr>
+                  <th>Layer</th>
+                  <th>Technology</th>
+                  <th>Responsibility</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Frontend UI</strong></td>
+                  <td>React 19, TypeScript, Vite 8, Astryx Design System (<code>noir</code> theme), Lucide</td>
+                  <td>Minimalist editorial workspace, NotesPanel, SettingsDialog, RichProse renderer.</td>
+                </tr>
+                <tr>
+                  <td><strong>Local Backend</strong></td>
+                  <td>Express 5, Node.js ESM (<code>esbuild</code> bundle)</td>
+                  <td>SSE streaming agent loop (<code>server/agent.ts</code>), tool approvals, local JSON persistence.</td>
+                </tr>
+                <tr>
+                  <td><strong>Persistence</strong></td>
+                  <td><code>data/chats.json</code>, <code>data/notes.json</code>, <code>data/secrets.json</code></td>
+                  <td>Zero external database server required; all chats, notes, and API keys stay local on disk.</td>
+                </tr>
+                <tr>
+                  <td><strong>Typesetting</strong></td>
+                  <td>Newsreader, JetBrains Mono, KaTeX 0.19, Shiki 4.6</td>
+                  <td>Publication-grade prose, exact mathematical notation, and readable code blocks.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="product-section wide">
+          <h2>Explore Other NovaForge Products</h2>
+          <div class="product-nav-cards">
+            <a href="float.html" class="product-nav-card">
+              <h4>Float</h4>
+              <span>Our flagship car rental operations &amp; finance command center for Indian fleets (₹6L–₹21L).</span>
+            </a>
+            <a href="saathi.html" class="product-nav-card">
+              <h4>Saathi</h4>
+              <span>Local-first voice &amp; screen desktop companion with ~1 ms English/Hinglish shortcuts. Not for sale.</span>
+            </a>
+            <a href="index.html" class="product-nav-card">
+              <h4>NovaForge Home</h4>
+              <span>Return to the main overview, ROI calculator, pricing plans, and founder contact details.</span>
+            </a>
+          </div>
+        </section>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div><strong>NovaForge</strong> · Built by Prabhjot, Shiva &amp; Yatharth</div>
+      <div><a href="index.html">Back to home</a> · <a href="mailto:info.novaforge.2026@gmail.com">info.novaforge.2026@gmail.com</a></div>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
