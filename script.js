@@ -364,7 +364,7 @@
     });
   });
 
-  /* ── NovaForge Labs Tabs (Float Personal & Float Hear) ───────────────── */
+  /* ── NovaForge Labs Tabs (Folic & Saathi) ────────────────────────────── */
   document.querySelectorAll(".lab-tab").forEach((tab) => {
     tab.addEventListener("click", () => {
       const group = tab.dataset.labGroup;
