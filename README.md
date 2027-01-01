@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/float-logo.png" width="88" height="88" alt="Float Logo" />
+<img src="assets/novaforge-logo.png" width="96" height="96" alt="NovaForge Logo" />
 
 # NovaForge
 
@@ -90,7 +90,10 @@ NovaForge/
 ├── script.js                  # Scroll-spy nav, terminal showcase, switchers, workflow & inquiry form
 ├── favicon.ico                # Multi-resolution browser favicon (16px–256px)
 ├── assets/
-│   ├── float-logo.png         # Float squircle logo (256×256)
+│   ├── novaforge-logo.png     # Official NovaForge logo (512×512 transparent)
+│   ├── novaforge-logo-256.png # NovaForge header & favicon PNG (256×256)
+│   ├── apple-touch-icon.png   # NovaForge Apple touch icon (180×180)
+│   ├── float-logo.png         # Float product emblem (navy open ring)
 │   ├── step-1-launch.png      # Workflow screenshot: Local workspace & wash queue
 │   ├── step-2-apikey.png      # Workflow screenshot: Encrypted API keys & spend caps
 │   └── step-3-approvals.png   # Workflow screenshot: Owner approvals & locked GST invoices
